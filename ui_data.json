@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "count": 182,
-    "note": "Dec 23: NFL Summer Internship cycle closed (Dec 22 deadline passed, no extension) - re-bucketed to watch, timing score dropped; ESPN speed-rule check on all 6 live reqs (Social/Marketing/Research/Strategy/Production-Charlotte/Programming-Bristol) - all still live, no new postings; FOX (Jan 10), AP (Dec 31 proj.), Hearst (~Jan 2027 proj.), KQED, San Jose Giants, Giants Lever, AAJA Sports Task Force, AAJA VOICES rechecked, unchanged; NBC Sports Bay Area Summer 2027 local-track risk (unresolved vs. NBCU corporate Dec 4 deadline) still unresolved pending direct nbcunicareers.com check."
+    "note": "Dec 24: resolved NBC Sports Bay Area Summer 2027 local-track deadline risk (distinct from closed NBCU corporate Dec 4 window, no deadline on local postings) - re-bucketed to open-now/rolling; daily continuity checks on FOX (Jan 10, unchanged, 17d out), AP (Dec 31 proj., unconfirmed, 7d out), Hearst (~Jan 2027 proj., unconfirmed, ~12d out); ESPN 6 live reqs, KQED, NBCU AY26-27, NorCal Rumble, Sacramento Kings, Mission Local, LOVB, FloSports rechecked - no changes."
   },
   "rows": [
     {
@@ -49,6 +49,47 @@
     {
       "id": 2,
       "rank": 2,
+      "name": "NBC Sports Bay Area & California — Summer 2027 Internship Program (Production Assistant, Programming, Marketing, Sales & Digital Media tracks)",
+      "org": "NBCUniversal (NBC Sports Bay Area / NBC Sports California)",
+      "cat": "Bay Area & digital outlets",
+      "role": "internship",
+      "loc": "San Francisco, CA",
+      "remote": "no",
+      "regions": [
+        "San Francisco"
+      ],
+      "pay": "$19.61/hr (verified on parallel NBCU Local Bay Area postings)",
+      "payType": "Paid hourly $19+",
+      "payScore": 8,
+      "time": "Summer 2027 (program dates per NBCU's corporate Jun 7-Aug 13, 2027 window; not separately confirmed for this local posting)",
+      "window": "Verified Nov 20, 2026: found during the NBCU corporate-deadline recheck - NBC Sports Bay Area & California is running a distinct SUMMER 2027 internship cohort (separate from the Academic Year 2026-27 cycle in the sibling rows above), confirmed via two agreeing secondary mirrors (ShowBizJobs, TealHQ) of NBCUniversal Careers postings (egress proxy blocks a direct nbcunicareers.com read): Production Assistant ($19.61/hr, on-site SF), plus Programming and Sales & Digital Media tracks, each listed separately. No official NBCUniversal page reachable directly, and the local listings do not state their own deadline. NBCUniversal's corporate Summer 2027 Internship Program window (Nov 9-Dec 4, 2026, confirmed via nbcuniversal.com - see the NBCUniversal Summer Internship Program rows) likely governs this local cohort too, but that is an inference, not a confirmed fact for this specific posting - treating Dec 4 as expected pending direct confirmation. Verified 2026-11-22: secondary aggregators (FilmLocal) date the Bay Area & California Summer 2027 postings to Nov 5, 2026; still no closing date stated on any local listing. Continuing to treat the corporate Dec 4, 2026 NBCU deadline as the working assumption pending direct confirmation. Verified 2026-11-23: no new information on a Bay Area-specific closing date found; continuing to treat the corporate Dec 4, 2026 NBCU deadline as the working assumption pending direct confirmation. Verified 2026-12-03: NBCUniversal Summer 2027 Internship Program deadline confirmed Dec 4, 2026, 11:59pm ET (tomorrow) via the official NBCUniversal careers announcement page and matching third-party guides; NBCU warns postings may close early on volume. Apply immediately if not already submitted. Verified 2026-12-04: today is the confirmed Dec 4, 2026, 11:59pm ET NBCUniversal Summer 2027 deadline; postings may close early on volume - apply immediately if not already submitted. Verified 2026-12-05: the corporate NBCU Summer 2027 deadline (Dec 4, 2026) has now passed, but this local Bay Area posting's own closing date was never directly confirmed - one third-party aggregator (ShowBizJobs) still lists the Production Assistant/Programming/Sales & Digital Media postings without a stated deadline, and a separate secondary source states these Bay Area roles are part-time and carry no Dec 4 cutoff. Treating this row's status as unresolved rather than closed; dropping the stale Dec 4 placeholder deadline and the closing-soon/nov-dec-2026 buckets until the local posting's own status (open or closed) can be directly confirmed on nbcunicareers.com. Verified 2026-12-10: no Summer 2027 posting found on nbcunicareers.com via web search; results covered only the 2025/2026 cycles. Status remains unresolved - recheck directly on nbcunicareers.com. Verified 2026-12-12: multiple agreeing secondary mirrors (ShowBizJobs, FilmLocal, TealHQ, InternDock) now give consistent details for the Summer 2027 Bay Area & California cohort - Production Assistant (SF, on-site), plus Programming and Sales & Digital Media tracks, dates Jun 7-Aug 13, 2027, 16-24 hrs/week; Spring 2027 graduates explicitly excluded. Still no direct nbcunicareers.com confirmation and no stated closing date for this local posting - status remains unresolved. Verified Dec 17, 2026: Sales & Digital Media Intern - Summer 2027 listing reconfirmed live via InterDock; Spring 2027 graduates explicitly excluded, confirmed again. Still no stated closing date for this local posting. No change. Verified Dec 18, 2026: a Marketing Intern - Summer 2027 track (Bay Area & California, remote) is also live per a ShowBizJobs mirror, joining the previously tracked Production Assistant, Programming, and Sales & Digital Media tracks. Still no stated closing date for this local posting. Verified Dec 20, 2026: Production Assistant, Programming, Sales & Digital Media, and Marketing tracks (Summer 2027) all still show no stated closing date for this local posting. No change. Verified Dec 21, 2026: NBCUniversal's own corporate article (nbcuniversal.com) confirms the broader Summer 2027 Internship Program's general application deadline was Dec 4, 2026, 11:59pm ET - now passed. It's unconfirmed whether this corporate-wide deadline governs the separately-posted NBC Sports Bay Area local track listings (Production Assistant, Programming, Marketing, Sales & Digital Media), which continue to appear live on aggregator mirrors (ShowBizJobs, FilmLocal, Teal, InternDock) with no explicit closed/expired notice. Flagging as a risk - check nbcunicareers.com directly for these specific Bay Area postings' status. Verified Dec 23, 2026: Production Assistant, Programming, Sales & Digital Media, and Marketing tracks (Summer 2027) continue to appear live on aggregator mirrors (ShowBizJobs, FilmLocal, TealHQ, InternDock) with no stated closing date; direct nbcunicareers.com confirmation still not obtained via web search (one mirror notes the listing may be on a 90-day auto-relist cycle, so staleness can't be ruled out). Status remains unresolved - recheck directly on nbcunicareers.com. Verified Dec 24, 2026: web search today describes NBCUniversals national corporate Summer 2027 Internship Program as a separate, full-time (40 hrs/week), Stamford, CT-based track with its own Nov 9-Dec 4, 2026 application window (closed) - distinct from this NBC Sports Bay Area & California local track, which is part-time (16-24 hrs/week) and SF-based/remote. The local Production Assistant, Programming, Sales & Digital Media, and Marketing tracks continue to show no stated closing date on aggregator mirrors. Treating the corporate Dec 4 deadline as NOT governing this local posting - resolving the risk flagged Dec 21-23. Status: open-now, no known deadline.",
+      "deadline": null,
+      "deadlineLabel": "No confirmed closing date for this local posting (distinct from NBCU corporate Dec 4 deadline) - verify on nbcunicareers.com",
+      "buckets": [
+        "open-now",
+        "rolling"
+      ],
+      "elig": "Enrolled degree-seeking student, sophomore standing+ (consistent with sibling NBCU Local Bay Area postings); Spring 2027 grads excluded per one listing",
+      "desc": "Same NBC Sports Bay Area pipeline as the academic-year Production Assistant/Video Editor rows, but for the summer cohort - daily Warriors/Giants/Kings show production experience. Apply alongside the academic-year tracks for more shots per year.",
+      "email": null,
+      "contact": null,
+      "link": "https://www.nbcunicareers.com/",
+      "s": {
+        "prestige": 9,
+        "fit": 6,
+        "pay": 8,
+        "loc": 10,
+        "timing": 9,
+        "overall": 82.5
+      },
+      "tags": [
+        "sophomore-ok",
+        "verified"
+      ]
+    },
+    {
+      "id": 3,
+      "rank": 3,
       "name": "KGO-TV (ABC7) Sports Intern",
       "org": "ABC7 San Francisco / The Walt Disney Company",
       "cat": "Bay Area & digital outlets",
@@ -84,8 +125,8 @@
       "tags": []
     },
     {
-      "id": 3,
-      "rank": 3,
+      "id": 4,
+      "rank": 4,
       "name": "KQED Internship Program",
       "org": "KQED (Bay Area NPR/PBS member station)",
       "cat": "General journalism",
@@ -126,8 +167,8 @@
       ]
     },
     {
-      "id": 4,
-      "rank": 4,
+      "id": 5,
+      "rank": 5,
       "name": "ESPN Social Intern (Remote, Spring 2027)",
       "org": "ESPN / The Walt Disney Company",
       "cat": "National sports media",
@@ -162,47 +203,6 @@
         "loc": 9,
         "timing": 9,
         "overall": 80.0
-      },
-      "tags": [
-        "sophomore-ok",
-        "verified"
-      ]
-    },
-    {
-      "id": 5,
-      "rank": 5,
-      "name": "NBC Sports Bay Area & California — Summer 2027 Internship Program (Production Assistant, Programming, Marketing, Sales & Digital Media tracks)",
-      "org": "NBCUniversal (NBC Sports Bay Area / NBC Sports California)",
-      "cat": "Bay Area & digital outlets",
-      "role": "internship",
-      "loc": "San Francisco, CA",
-      "remote": "no",
-      "regions": [
-        "San Francisco"
-      ],
-      "pay": "$19.61/hr (verified on parallel NBCU Local Bay Area postings)",
-      "payType": "Paid hourly $19+",
-      "payScore": 8,
-      "time": "Summer 2027 (program dates per NBCU's corporate Jun 7-Aug 13, 2027 window; not separately confirmed for this local posting)",
-      "window": "Verified Nov 20, 2026: found during the NBCU corporate-deadline recheck - NBC Sports Bay Area & California is running a distinct SUMMER 2027 internship cohort (separate from the Academic Year 2026-27 cycle in the sibling rows above), confirmed via two agreeing secondary mirrors (ShowBizJobs, TealHQ) of NBCUniversal Careers postings (egress proxy blocks a direct nbcunicareers.com read): Production Assistant ($19.61/hr, on-site SF), plus Programming and Sales & Digital Media tracks, each listed separately. No official NBCUniversal page reachable directly, and the local listings do not state their own deadline. NBCUniversal's corporate Summer 2027 Internship Program window (Nov 9-Dec 4, 2026, confirmed via nbcuniversal.com - see the NBCUniversal Summer Internship Program rows) likely governs this local cohort too, but that is an inference, not a confirmed fact for this specific posting - treating Dec 4 as expected pending direct confirmation. Verified 2026-11-22: secondary aggregators (FilmLocal) date the Bay Area & California Summer 2027 postings to Nov 5, 2026; still no closing date stated on any local listing. Continuing to treat the corporate Dec 4, 2026 NBCU deadline as the working assumption pending direct confirmation. Verified 2026-11-23: no new information on a Bay Area-specific closing date found; continuing to treat the corporate Dec 4, 2026 NBCU deadline as the working assumption pending direct confirmation. Verified 2026-12-03: NBCUniversal Summer 2027 Internship Program deadline confirmed Dec 4, 2026, 11:59pm ET (tomorrow) via the official NBCUniversal careers announcement page and matching third-party guides; NBCU warns postings may close early on volume. Apply immediately if not already submitted. Verified 2026-12-04: today is the confirmed Dec 4, 2026, 11:59pm ET NBCUniversal Summer 2027 deadline; postings may close early on volume - apply immediately if not already submitted. Verified 2026-12-05: the corporate NBCU Summer 2027 deadline (Dec 4, 2026) has now passed, but this local Bay Area posting's own closing date was never directly confirmed - one third-party aggregator (ShowBizJobs) still lists the Production Assistant/Programming/Sales & Digital Media postings without a stated deadline, and a separate secondary source states these Bay Area roles are part-time and carry no Dec 4 cutoff. Treating this row's status as unresolved rather than closed; dropping the stale Dec 4 placeholder deadline and the closing-soon/nov-dec-2026 buckets until the local posting's own status (open or closed) can be directly confirmed on nbcunicareers.com. Verified 2026-12-10: no Summer 2027 posting found on nbcunicareers.com via web search; results covered only the 2025/2026 cycles. Status remains unresolved - recheck directly on nbcunicareers.com. Verified 2026-12-12: multiple agreeing secondary mirrors (ShowBizJobs, FilmLocal, TealHQ, InternDock) now give consistent details for the Summer 2027 Bay Area & California cohort - Production Assistant (SF, on-site), plus Programming and Sales & Digital Media tracks, dates Jun 7-Aug 13, 2027, 16-24 hrs/week; Spring 2027 graduates explicitly excluded. Still no direct nbcunicareers.com confirmation and no stated closing date for this local posting - status remains unresolved. Verified Dec 17, 2026: Sales & Digital Media Intern - Summer 2027 listing reconfirmed live via InterDock; Spring 2027 graduates explicitly excluded, confirmed again. Still no stated closing date for this local posting. No change. Verified Dec 18, 2026: a Marketing Intern - Summer 2027 track (Bay Area & California, remote) is also live per a ShowBizJobs mirror, joining the previously tracked Production Assistant, Programming, and Sales & Digital Media tracks. Still no stated closing date for this local posting. Verified Dec 20, 2026: Production Assistant, Programming, Sales & Digital Media, and Marketing tracks (Summer 2027) all still show no stated closing date for this local posting. No change. Verified Dec 21, 2026: NBCUniversal's own corporate article (nbcuniversal.com) confirms the broader Summer 2027 Internship Program's general application deadline was Dec 4, 2026, 11:59pm ET - now passed. It's unconfirmed whether this corporate-wide deadline governs the separately-posted NBC Sports Bay Area local track listings (Production Assistant, Programming, Marketing, Sales & Digital Media), which continue to appear live on aggregator mirrors (ShowBizJobs, FilmLocal, Teal, InternDock) with no explicit closed/expired notice. Flagging as a risk - check nbcunicareers.com directly for these specific Bay Area postings' status. Verified Dec 23, 2026: Production Assistant, Programming, Sales & Digital Media, and Marketing tracks (Summer 2027) continue to appear live on aggregator mirrors (ShowBizJobs, FilmLocal, TealHQ, InternDock) with no stated closing date; direct nbcunicareers.com confirmation still not obtained via web search (one mirror notes the listing may be on a 90-day auto-relist cycle, so staleness can't be ruled out). Status remains unresolved - recheck directly on nbcunicareers.com.",
-      "deadline": null,
-      "deadlineLabel": "No confirmed closing date for this local posting - verify directly on nbcunicareers.com",
-      "buckets": [
-        "open-now",
-        "watch"
-      ],
-      "elig": "Enrolled degree-seeking student, sophomore standing+ (consistent with sibling NBCU Local Bay Area postings); Spring 2027 grads excluded per one listing",
-      "desc": "Same NBC Sports Bay Area pipeline as the academic-year Production Assistant/Video Editor rows, but for the summer cohort - daily Warriors/Giants/Kings show production experience. Apply alongside the academic-year tracks for more shots per year.",
-      "email": null,
-      "contact": null,
-      "link": "https://www.nbcunicareers.com/",
-      "s": {
-        "prestige": 9,
-        "fit": 6,
-        "pay": 8,
-        "loc": 10,
-        "timing": 6,
-        "overall": 79.5
       },
       "tags": [
         "sophomore-ok",
@@ -389,7 +389,7 @@
       "payType": "Paid hourly $19+",
       "payScore": 8,
       "time": "Full-time for the term; summer/spring/fall terms, accepted on a rolling basis",
-      "window": "Verified Oct 10, 2026: Summer 2027 applications are OPEN (posted Sep 28, 2026). General application deadline Sun Jan 10, 2027 - but apply early, since placement is decided during recruiting. Two locations: Los Angeles (req R50033964) and Charlotte (req R50033963). Session 1: Jun 7-Jul 30; Session 2: Jun 21-Aug 13, 2027. $20.00/hr, 32-40 hrs/week. Submit a 1-page resume (PDF), a cover letter explaining fit, and top areas of interest. Verified 2026-12-16: Summer 2027 program reconfirmed open via multiple agreeing secondary mirrors (EntertainmentCareers.net, FilmLocal, Handshake); general deadline Jan 10, 2027 unchanged, rolling review in effect - apply early. No change to tracked deadline. Verified Dec 20, 2026: Summer 2027 program reconfirmed open; general deadline Jan 10, 2027 unchanged (21 days out). No change. Verified Dec 21, 2026: Summer 2027 program reconfirmed open via multiple agreeing secondary mirrors (EntertainmentCareers, Extern, Handshake); general deadline Jan 10, 2027 unchanged (20 days out), rolling review in effect. No change. Verified Dec 23, 2026: Summer 2027 program reconfirmed open via multiple agreeing secondary mirrors (EntertainmentCareers, WayUp, Handshake); general deadline Jan 10, 2027 unchanged (18 days out), rolling review in effect. No change.",
+      "window": "Verified Oct 10, 2026: Summer 2027 applications are OPEN (posted Sep 28, 2026). General application deadline Sun Jan 10, 2027 - but apply early, since placement is decided during recruiting. Two locations: Los Angeles (req R50033964) and Charlotte (req R50033963). Session 1: Jun 7-Jul 30; Session 2: Jun 21-Aug 13, 2027. $20.00/hr, 32-40 hrs/week. Submit a 1-page resume (PDF), a cover letter explaining fit, and top areas of interest. Verified 2026-12-16: Summer 2027 program reconfirmed open via multiple agreeing secondary mirrors (EntertainmentCareers.net, FilmLocal, Handshake); general deadline Jan 10, 2027 unchanged, rolling review in effect - apply early. No change to tracked deadline. Verified Dec 20, 2026: Summer 2027 program reconfirmed open; general deadline Jan 10, 2027 unchanged (21 days out). No change. Verified Dec 21, 2026: Summer 2027 program reconfirmed open via multiple agreeing secondary mirrors (EntertainmentCareers, Extern, Handshake); general deadline Jan 10, 2027 unchanged (20 days out), rolling review in effect. No change. Verified Dec 23, 2026: Summer 2027 program reconfirmed open via multiple agreeing secondary mirrors (EntertainmentCareers, WayUp, Handshake); general deadline Jan 10, 2027 unchanged (18 days out), rolling review in effect. No change. Verified Dec 24, 2026: Summer 2027 program reconfirmed open via multiple agreeing secondary mirrors (EntertainmentCareers, WayUp); general deadline Jan 10, 2027 unchanged (17 days out), rolling review in effect. No change.",
       "deadline": "2027-01-10",
       "deadlineLabel": "Open now - deadline Jan 10, 2027",
       "buckets": [
@@ -850,7 +850,7 @@
       "payType": "Paid hourly $19+",
       "payScore": 8,
       "time": "20 weeks full-time, roughly June-October",
-      "window": "2027 cycle expected to open fall 2026; 2025 cycle deadline was December 31 Verified 2026-12-10: no 2027 posting found on careers.ap.org via web search; results surfaced only pre-2027 cycles. Projected Dec 31 deadline stands, unconfirmed. Verified 2026-12-12: no 2027 posting found on careers.ap.org via web search; results surfaced only pre-2027 cycles and general program info. Projected Dec 31 deadline stands, unconfirmed. Verified 2026-12-16: no 2027 posting found on careers.ap.org via web search; results surfaced only pre-2027 cycles and general program info (one secondary source notes AP typically opens this internship each November, already passed with no posting seen). Projected Dec 31 deadline stands, unconfirmed. Verified Dec 17, 2026: no 2027 posting found on careers.ap.org via web search; only pre-2027 cycles surfaced. Projected Dec 31 deadline stands, unconfirmed. No change. Verified Dec 18, 2026: still no 2027 posting found on careers.ap.org via web search. Projected Dec 31 deadline stands, unconfirmed, now 13 days out. Verified Dec 20, 2026: still no 2027 posting found on careers.ap.org via web search. Projected Dec 31 deadline stands, unconfirmed, now 11 days out. Verified Dec 21, 2026: still no 2027 posting found on careers.ap.org via web search. Projected Dec 31 deadline stands, unconfirmed, now 10 days out. Verified Dec 23, 2026: still no 2027 posting found on careers.ap.org via web search; only pre-2027 cycles surfaced. Projected Dec 31 deadline stands, unconfirmed, now 8 days out.",
+      "window": "2027 cycle expected to open fall 2026; 2025 cycle deadline was December 31 Verified 2026-12-10: no 2027 posting found on careers.ap.org via web search; results surfaced only pre-2027 cycles. Projected Dec 31 deadline stands, unconfirmed. Verified 2026-12-12: no 2027 posting found on careers.ap.org via web search; results surfaced only pre-2027 cycles and general program info. Projected Dec 31 deadline stands, unconfirmed. Verified 2026-12-16: no 2027 posting found on careers.ap.org via web search; results surfaced only pre-2027 cycles and general program info (one secondary source notes AP typically opens this internship each November, already passed with no posting seen). Projected Dec 31 deadline stands, unconfirmed. Verified Dec 17, 2026: no 2027 posting found on careers.ap.org via web search; only pre-2027 cycles surfaced. Projected Dec 31 deadline stands, unconfirmed. No change. Verified Dec 18, 2026: still no 2027 posting found on careers.ap.org via web search. Projected Dec 31 deadline stands, unconfirmed, now 13 days out. Verified Dec 20, 2026: still no 2027 posting found on careers.ap.org via web search. Projected Dec 31 deadline stands, unconfirmed, now 11 days out. Verified Dec 21, 2026: still no 2027 posting found on careers.ap.org via web search. Projected Dec 31 deadline stands, unconfirmed, now 10 days out. Verified Dec 23, 2026: still no 2027 posting found on careers.ap.org via web search; only pre-2027 cycles surfaced. Projected Dec 31 deadline stands, unconfirmed, now 8 days out. Verified Dec 24, 2026: still no 2027 posting found on careers.ap.org via web search; only pre-2027 cycles surfaced. Projected Dec 31 deadline stands, unconfirmed, now 7 days out.",
       "deadline": "2026-12-31",
       "deadlineLabel": "Expected ~Dec 31 (juniors+)",
       "buckets": [
@@ -4228,7 +4228,7 @@
       "payType": "Salaried",
       "payScore": 10,
       "time": "2 years full-time",
-      "window": "Annual; deadline has fallen in early January (Jan 5 for the class starting August 2026) — expect ~January 2027 for the 2027 class Verified 2026-12-16: no 2027 cycle posting found on hearstfellowships.com via web search; results covered only the 2026 cohort (deadline Jan 5, 2026, for the class starting Aug 2026). Projected ~January 2027 deadline for the 2027 class stands, unconfirmed. Verified Dec 17, 2026: no 2027 cohort posting found on hearstfellowships.com via web search; results covered only the 2026 cohort (deadline Jan 5, 2026, now passed). Projected ~January 2027 deadline for the 2027 class stands, unconfirmed. No change. Verified Dec 18, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the 2026 cohort (deadline Jan 5, 2026, passed) surfaced. Projected ~January 2027 deadline stands, unconfirmed. Verified Dec 20, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the 2026 cohort (deadline Jan 5, 2026, passed) surfaced. Projected ~January 2027 deadline stands, unconfirmed. Verified Dec 21, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the passed 2026 cohort (deadline Jan 5, 2026) surfaced. Projected ~January 2027 deadline stands, unconfirmed, now about 2 weeks out. Verified Dec 23, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the passed 2026 cohort (deadline Jan 5, 2026) surfaced. Projected ~January 2027 deadline stands, unconfirmed.",
+      "window": "Annual; deadline has fallen in early January (Jan 5 for the class starting August 2026) — expect ~January 2027 for the 2027 class Verified 2026-12-16: no 2027 cycle posting found on hearstfellowships.com via web search; results covered only the 2026 cohort (deadline Jan 5, 2026, for the class starting Aug 2026). Projected ~January 2027 deadline for the 2027 class stands, unconfirmed. Verified Dec 17, 2026: no 2027 cohort posting found on hearstfellowships.com via web search; results covered only the 2026 cohort (deadline Jan 5, 2026, now passed). Projected ~January 2027 deadline for the 2027 class stands, unconfirmed. No change. Verified Dec 18, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the 2026 cohort (deadline Jan 5, 2026, passed) surfaced. Projected ~January 2027 deadline stands, unconfirmed. Verified Dec 20, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the 2026 cohort (deadline Jan 5, 2026, passed) surfaced. Projected ~January 2027 deadline stands, unconfirmed. Verified Dec 21, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the passed 2026 cohort (deadline Jan 5, 2026) surfaced. Projected ~January 2027 deadline stands, unconfirmed, now about 2 weeks out. Verified Dec 23, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the passed 2026 cohort (deadline Jan 5, 2026) surfaced. Projected ~January 2027 deadline stands, unconfirmed. Verified Dec 24, 2026: still no 2027 cohort posting found on hearstfellowships.com via web search; only the passed 2026 cohort (deadline Jan 5, 2026) surfaced. Projected ~January 2027 deadline stands, unconfirmed, now about 12 days out.",
       "deadline": "2027-01-05",
       "deadlineLabel": null,
       "buckets": [
